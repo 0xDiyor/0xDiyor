@@ -1,4 +1,3 @@
-<h1 align="center">Diyor</h1>
 
 <p align="center"><i>Sometimes I dream of saving the world.</i></p>
 
