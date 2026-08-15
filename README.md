@@ -11,11 +11,11 @@
 ```
                         diyor@0xdiyor
                         ─────────────────────────────────────────────
- ██████  ██   ██        Locale      Denver, CO
-██    ██  ██ ██         Interests   Reverse Engineering · Pentesting ·
-██ ██ ██   ███                      Incident Response · Vulnerability Management
-██    ██  ██ ██         Role        IT Helpdesk Technician @ CCD
- ██████  ██   ██        Intern      IT Security @ Boulder County SO
+ ██████   ██   ██       Locale      Denver, CO
+██   ███   ██ ██        Interests   Reverse Engineering · Pentesting ·
+██  █ ██    ███                     Incident Response · Vulnerability Management
+███   ██   ██ ██        Role        IT Helpdesk Technician @ CCD
+ ██████   ██   ██       Intern      IT Security @ Boulder County SO
                         Studying    B.S. Cybersecurity · WGU
                         Certs       CySA+ · Security+ · Network+ ·
                                     AZ-104 · NCA-AIIO
