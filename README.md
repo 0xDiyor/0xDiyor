@@ -1,5 +1,3 @@
-<p align="center"><i>Sometimes I dream of saving the world</i></p>
-
 <p align="center">
   <a href="https://0xdiyor.com"><img src="https://img.shields.io/badge/Portfolio-FF5C1C?style=for-the-badge&labelColor=FF5C1C" /></a>
   <a href="https://linkedin.com/in/diyor-r/"><img src="https://img.shields.io/badge/LinkedIn-FF5C1C?style=for-the-badge&labelColor=FF5C1C" /></a>
